@@ -1,0 +1,353 @@
+body{
+    margin: 0;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 12px;
+}
+.cap{
+    height: 174px;
+}
+
+.stories{
+    height: 104px;
+    padding: 34px;
+    text-align: center;
+}
+
+.entrades{
+    width: 1710px;
+    margin: auto;
+    overflow: hidden;
+
+}
+
+.foto{
+    width: 83px;
+    height: 83px;
+    border-radius: 50%;
+    background-size: 90%;
+    position: relative;
+}
+
+.foto:before{
+    content: "";
+    display: block;
+    width: 89px;
+    height: 89px;
+    border-radius: 50%;
+    background: white;
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    z-index: -1;
+}
+
+.foto:after{
+    content: "";
+    display: block;
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    background: conic-gradient( pink, purple, orange);
+    position: absolute;
+    top: -6px;
+    left: -6px;
+    z-index: -2;
+}
+
+.nom{
+    width: 83px;
+    height: 23px;
+    line-height: 24px;
+    text-align: center;
+}
+
+.people{
+    height: 104px;
+    width: 83px;
+    display: inline-block;
+    margin: 0 15px;
+    opacity: 80%;
+}
+
+.people:hover{
+    opacity: 100%;
+}
+
+.Mariam{
+    background-image: url(../img/stories/12mariam.jpg);
+    background-position: 3px -10px;
+}
+
+.Buck{
+    background-image: url(../img/stories/Buck_S9_Promo_2-Cropped.webp);
+}
+
+.Eddie{
+    background-image: url(../img/stories/Eddie_S9_Promo_1-Cropped.webp);
+}
+
+.Hen{
+    background-image: url(../img/stories/Hen_S9_Promo_1-Cropped.webp);
+}
+
+.Chimney{
+    background-image: url(../img/stories/Chimney_S9_Promo_1-Cropped.webp);
+}
+
+.Athena{
+    background-image: url(../img/stories/Athena_S9_Promo_1-Cropped.webp);
+}
+
+.Maddie{
+    background-image: url(../img/stories/Maddie_S9_Promo_1.webp);
+}
+
+.May{
+    background-image: url(../img/stories/May_S9_Promo_2.webp);
+}
+
+
+.entrada{
+    height: 624px;
+    width: 536px;
+    margin: 17px;
+    float: left;
+}
+
+.imatge{
+    height: 536px;
+    width: 536px;
+}
+
+.info{
+    width: 506px;
+    height: 58px;
+    padding: 15px;
+}
+
+
+.e01 .imatge{
+        background-image: url(../img/ifpagram_4.jpg);
+}
+
+.e02 .imatge{
+        background-image: url(../img/ifpagram_5.jpg);
+}
+
+.e03 .imatge{
+        background-image: url(../img/ifpagram_6.jpg);
+}
+
+.e04 .imatge{
+        background-image: url(../img/ifpagram_7.jpg);
+}
+
+.e05 .imatge{
+        background-image: url(../img/ifpagram_8.jpg);
+}
+
+.e06 .imatge{
+        background-image: url(../img/ifpagram_9.jpg);
+}
+
+.e07 .imatge{
+        background-image: url(../img/ifpagram_10.jpg);
+}
+
+.e08 .imatge{
+        background-image: url(../img/ifpagram_11.jpg);
+}
+
+.e09 .imatge{
+        background-image: url(../img/ifpagram_12.jpg);
+}
+
+.autor{
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-size: 90%;
+    float: left;
+}
+
+.e01 .autor{
+    background-image: url(../img/stories/12mariam.jpg);
+    background-position: 3px -5px;
+}
+
+.e02 .autor{
+    background-image: url(../img/stories/Buck_S9_Promo_2-Cropped.webp);
+}
+
+.e03 .autor{
+    background-image: url(../img/stories/Eddie_S9_Promo_1-Cropped.webp);
+}
+
+.e04 .autor{
+    background-image: url(../img/stories/Chimney_S9_Promo_1-Cropped.webp);
+}
+
+.e05 .autor{
+    background-image: url(../img/stories/Hen_S9_Promo_1-Cropped.webp);
+}
+
+.e06 .autor{
+    background-image: url(../img/stories/Athena_S9_Promo_1-Cropped.webp);
+}
+
+.e07 .autor{
+    background-image: url(../img/stories/Maddie_S9_Promo_1.webp);
+}
+
+.e08 .autor{
+    background-image: url(../img/stories/May_S9_Promo_2.webp);
+}
+
+.e09 .autor{
+    background-image: url(../img/stories/Harry_S9_Promo.webp);
+}
+
+
+
+.esquerra{
+    height: 58px;
+    width: 50%;
+    float: left;
+}
+
+.dreta{
+    height: 58px;
+    width: 50%;
+    float: left;
+}
+
+.nomautor{
+    margin: 0px 0px 0px 56px;
+    font-weight: 700;
+    height: 29px;
+    line-height: 29px;
+}
+
+.horapubli{
+    margin: 0px 0px 0px 56px;
+    height: 29px;
+    color: #aaa;
+}
+
+.hamburguesa{
+    width: 18px;
+    height: 28px;
+    float: right;
+    text-align: center;
+    line-height: 18px;
+    margin: 5px 5px 0px 0px;
+}
+
+.likes{
+    width: 28px;
+    height: 28px;
+    float: right;
+    background-image: url(../img/ifpagram_0.jpg);
+    background-size: cover;
+    background-position: 28px;
+    margin: 0px 5px 0px 0px;
+}
+
+.hits{
+    width: 100px;
+    height: 28px;
+    float: right;
+    text-align: right;
+    margin: 5px 5px 0px 0px;
+    line-height: 18px;
+    font-weight: 600;
+}
+
+.logo{
+    width: 210px;
+    height: 35px;
+    background-image: url(../img/logo_ifpagram.png);
+    background-size: cover;
+    background-position: 3px -5px;
+    
+}
+
+.enu{
+    width: 280px;
+    height: 35px;
+    background-image: url(../img/ifpagram_0.jpg);
+    margin: auto;
+    
+}
+
+.principal{
+    height: 28px;
+    width: 200px;
+    margin: auto;
+    font-size: 0px;
+}
+
+.principal li{
+    height: 26px;
+    width: 26px;
+    margin: 1px 12px;
+    list-style: none;
+    display: inline-block;
+}
+
+.home{
+    background-image:url(../img/ifpagram_0.jpg);
+    background-size: cover;
+    background-position: -1px ;
+}
+
+.search{
+    background-image:url(../img/ifpagram_0.jpg);
+    background-size: cover;
+    background-position: 145px;
+}
+
+.reels{
+    background-image:url(../img/ifpagram_0.jpg);
+    background-size: cover;
+    background-position: 85px;
+}
+
+.activity{
+    background-image:url(../img/ifpagram_0.jpg);
+    background-size: cover;
+    background-position: 26px;
+}
+
+
+input{
+  visibility: hidden;
+}
+
+.likes{
+  margin: 32px 0 0 0;
+  width: 16px;
+  height: 16px;
+  background: url(https://i.etsystatic.com/67159151/r/il/e70364/8355119727/il_1588xN.8355119727_du33.jpg);
+  position: relative;
+  background-size: 16px 16px;
+}
+
+.likes label{
+  display: block;
+  width: 16px;
+  height: 16px;
+  visibility: visible;
+  position: absolute;
+  top: 0;
+  left: 0;
+  cursor: pointer;
+  opacity: 0;
+  background: url(https://upload.wikimedia.org/wikipedia/commons/8/86/A_perfect_SVG_heart.svg);
+  
+  background-size: 16px 16px;
+}
+
+.likes input:checked+label{
+  opacity: 1;
+}

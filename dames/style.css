@@ -1,0 +1,94 @@
+.taulell{
+    width: 800px;
+    height: 800px;
+    background: ivory;
+    margin: auto;
+    border:solid 10px maroon;
+}
+
+.filera{
+    height: 100px;
+    background: #ff0000;
+    font-size: 0;
+}
+
+.casella{
+    height: 80px;
+    width: 80px;
+    background: black;
+    display: inline-block;
+    padding: 10px;
+}
+
+
+.filera:nth-child(odd) .casella:nth-child(odd){
+    background:white;
+    background-image: linear-gradient(45deg, white 30%, grey 100%);
+}
+
+.filera:nth-child(odd) .casella:nth-child(even){
+    background:black;
+    background-image: linear-gradient(45deg,#444, #000);
+}
+
+.filera:nth-child(even) .casella:nth-child(odd){
+    background:black;
+    background-image: linear-gradient(45deg,#444, #000);
+}
+
+.filera:nth-child(even) .casella:nth-child(even){
+    background:white;
+    background-image: linear-gradient(45deg, white 30%, grey 100%);
+}
+
+.fitxa{
+    width: 80px;
+    height: 80px;
+    background: rgb(70, 184, 255);
+    background-image: radial-gradient(rgb(192, 228, 251) 0%, rgb(0, 110, 255) 90%);
+    border-radius: 50%;
+    box-shadow: 3px 3px 5px rgb(45, 44, 44), 
+                inset -5px -5px 10px black;
+}
+
+/*
+.filera:nth-child(1) .fitxa, .filera:nth-child(2) .fitxa{
+    background-color: aquamarine;
+}
+*/
+
+.filera:nth-child(n+3) .fitxa{
+    background-color: rgb(224, 88, 133);
+    background-image: radial-gradient(rgb(219, 164, 182) 0%, rgb(201, 28, 106) 90%);
+}
+
+.filera:nth-child(n+7) .fitxa{
+    background-color: rgb(224, 88, 133);
+    background-image: radial-gradient( rgb(213, 166, 182) 0%, rgb(182, 25, 77) 90%);
+}
+
+
+
+.filera:nth-child(1) .fitxa:hover{
+    background: lightcyan;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .fitxa:hover{
+    background: lightcyan;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(7) .fitxa:hover{
+    background: lightpink;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .fitxa:hover{
+    background: lightpink;
+    position: relative;
+    top: -200px;
+}
